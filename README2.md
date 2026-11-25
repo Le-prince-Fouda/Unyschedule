@@ -8,6 +8,8 @@ The project was designed to replace a lengthy, error-prone manual scheduling pro
 
 - [Objectives](#objectives)
 - [Features](#features)
+- [Live Demo](#live-demo)
+- [Screenshots](#screenshots)
 - [Users and Permissions](#users-and-permissions)
 - [Business Rules](#business-rules)
 - [Technologies](#technologies)
@@ -52,6 +54,35 @@ The project was designed to replace a lengthy, error-prone manual scheduling pro
 - Planned temporary additions by lecturers and class representatives, for example to reserve a room for a make-up class.
 
 > Some features described above belong to the functional vision and roadmap. Their availability depends on the progress of the implementation.
+
+## Live Demo
+
+A deployed version of the application is available at the following address:
+
+**[Open the Unyschedule live demo](https://unyschedule-1.onrender.com)**
+
+> The application is hosted on Render. The first load may take a few moments if the service was inactive.
+
+## Screenshots
+
+This section will showcase the application's main interfaces.
+
+### Home Page
+
+<!-- Replace the path below with the path to your image, then remove the comment tags. -->
+<!-- ![Unyschedule home page](docs/screenshots/home-page.png) -->
+
+### Admin Dashboard
+
+<!-- ![Unyschedule admin dashboard](docs/screenshots/admin-dashboard.png) -->
+
+### Academic Data Management
+
+<!-- ![Academic data management](docs/screenshots/academic-data.png) -->
+
+### Timetable View
+
+<!-- ![Timetable view](docs/screenshots/timetable.png) -->
 
 ## Users and Permissions
 

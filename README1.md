@@ -8,6 +8,8 @@ Le projet a été conçu pour remplacer une planification manuelle longue et suj
 
 - [Objectifs](#objectifs)
 - [Fonctionnalités](#fonctionnalités)
+- [Démo en ligne](#démo-en-ligne)
+- [Captures d’écran](#captures-décran)
 - [Utilisateurs et droits](#utilisateurs-et-droits)
 - [Règles de gestion](#règles-de-gestion)
 - [Technologies](#technologies)
@@ -52,6 +54,35 @@ Le projet a été conçu pour remplacer une planification manuelle longue et suj
 - Ajouts temporaires prévus pour les enseignants et délégués, par exemple pour réserver une salle lors d’un cours de rattrapage.
 
 > Certaines fonctionnalités décrites ci-dessus appartiennent à la vision fonctionnelle et à la feuille de route. Leur disponibilité dépend de l’avancement de l’implémentation.
+
+## Démo en ligne
+
+Une version déployée de l’application est accessible à l’adresse suivante :
+
+**[Ouvrir la démo Unyschedule](https://unyschedule-1.onrender.com)**
+
+> L’application est hébergée sur Render. Son premier chargement peut prendre quelques instants si le service était en veille.
+
+## Captures d’écran
+
+Cette section présentera les principales interfaces de l’application.
+
+### Page d’accueil
+
+<!-- Remplacez le chemin ci-dessous par celui de votre image, puis supprimez les balises de commentaire. -->
+<!-- ![Page d’accueil d’Unyschedule](docs/screenshots/home-page.png) -->
+
+### Espace d’administration
+
+<!-- ![Espace d’administration d’Unyschedule](docs/screenshots/admin-dashboard.png) -->
+
+### Gestion des données académiques
+
+<!-- ![Gestion des données académiques](docs/screenshots/academic-data.png) -->
+
+### Consultation de l’emploi du temps
+
+<!-- ![Consultation de l’emploi du temps](docs/screenshots/timetable.png) -->
 
 ## Utilisateurs et droits
 
