@@ -251,4 +251,4 @@ Computer science student and developer of the Unyschedule project.
 
 ## License
 
-No license is currently specified. Add a `LICENSE` file before explicitly permitting the reuse or redistribution of the project.
+No license is currently specified. Add a `LICENSE`
